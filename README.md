@@ -1,5 +1,16 @@
-# Wiragen
-E-commerce project built with Laravel.
+# Wiragen e-commerce app
 
-![image](https://github.com/jalilhadjhabib/Wiragen/assets/101253359/a9f63d14-7fc2-4bb6-963b-23242dac7968)
-![image](https://github.com/jalilhadjhabib/Wiragen/assets/101253359/d826979f-dd5f-475a-b458-17128ada37c7)
+A Laravel storefront with product browsing, a shopping cart, checkout and order management.
+
+## What it does
+
+- Browse products by category and search the catalogue.
+- Manage cart quantities and apply coupons.
+- Place orders through the checkout workflow.
+- Manage products and orders from the back office.
+
+## Code structure
+
+Laravel routes connect the store and back-office workflows to PHP controllers. Blade views render the storefront, cart and checkout interfaces.
+
+This repository contains the historical project source.
