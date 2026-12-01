@@ -13,4 +13,11 @@ A Laravel storefront with product browsing, a shopping cart, checkout and order 
 
 Laravel routes connect the store and back-office workflows to PHP controllers. Blade views render the storefront, cart and checkout interfaces.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/storefront-home.webp" width="49%" alt="Storefront home page with the WiraGen hero">
+  <img src="screenshots/product-categories.webp" width="49%" alt="Product categories page">
+</p>
+
 This repository contains the historical project source.
