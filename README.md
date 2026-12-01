@@ -15,9 +15,7 @@ Laravel routes connect the store and back-office workflows to PHP controllers. B
 
 ## Screenshots
 
-<p align="center">
-  <img src="screenshots/storefront-home.webp" width="49%" alt="Storefront home page with the WiraGen hero">
-  <img src="screenshots/product-categories.webp" width="49%" alt="Product categories page">
-</p>
+<p align="center"><img src="screenshots/storefront-home.webp" width="88%" alt="Storefront home page with the WiraGen hero"></p>
+<p align="center"><img src="screenshots/product-categories.webp" width="88%" alt="Product categories page"></p>
 
 This repository contains the historical project source.
